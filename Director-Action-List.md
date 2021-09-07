@@ -1,16 +1,16 @@
 # Actor Actions
 
-### ACTOR
+ACTOR
 
-### SHOWACTOR
+SHOWACTOR
 
-### SPEAK
+SPEAK
 
-### THINK
+THINK
 
-### SET_POSE
+SET_POSE
 
-### PLAY_EMOTION
+PLAY_EMOTION
 
 # Dialogue Actions
 
