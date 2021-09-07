@@ -3,8 +3,11 @@
 ## Arin
 
 Name: Arin
+
 Description: bla bla bla
+
 Icon: Input icon
+
 
 ### Poses
 
