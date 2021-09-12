@@ -36,7 +36,7 @@ Instant
 
 Values: true, false
 
-Disables or enables text speedup. On by default.
+Disables or enables text speedup. Enabled by default
 
 ### CONTINUE_DIALOG
 
