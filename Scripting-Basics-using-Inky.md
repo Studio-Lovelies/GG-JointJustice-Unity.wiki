@@ -1,8 +1,8 @@
 # How to use inky
 
 Using inky itself is quite easy, and is fully documented.
-[Basic tutorial](https://www.inklestudios.com/ink/web-tutorial/)
-[Full Documentation](https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md)
+- [Basic tutorial](https://www.inklestudios.com/ink/web-tutorial/)
+- [Full Documentation](https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md)
 
 We support all inky functionality, so feel free to go nuts with it.
 
