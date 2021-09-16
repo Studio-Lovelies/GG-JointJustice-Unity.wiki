@@ -205,6 +205,40 @@ Description:
 
 # Songs
 
+- aBoyAndHisTrial
+- aKissFromARose
+- announcePatrol
+- confessionPatrol
+- congratulationsInTheShower
+- dragonObjection
+- fightThroughRinoOrPumaForTheTruth
+- fyiIWannaXYourExaminationAllegro
+- fyiIWannaXYourExaminationModerato
+- GGJJROSS
+- HUFFPUFFPURSUIT
+- investigationJoonyer
+- investigationUniCore
+- logicAndTrains
+- misunderstoodCreativity
+- ninjaSexPursuit
+- objectsOfVictory
+- prelude6969
+- prologueInPMinor
+- simplePlotOfInvestigation
+- starlightObjection
+- turnaboutGrumpsters
+- tutorialBoysTragicallyGenericReminiscence
+
+
 # Background Scenes
 
+- TMPH_Assistant
+- TMPH_Defense
+- TMPH_Judge
+- TMPH_Prosecution
+- TMPH_Witness
+
+
 # Animations
+
+Not yet implemented
