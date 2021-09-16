@@ -133,7 +133,75 @@ Description:
 
 # Evidence
 
+- Attorneys_Badge
+- Bent_Coins
+- Jory_Srs_Letter
+- Jorys_Backpack
+- Livestream_Recording
+- Plumber_Invoice
+- Stolen_Dinos
+- Switch
+
 # SFX
+
+- airGuitar
+- bleep
+- cancel
+- chug
+- crowdCheer
+- damage1
+- damage2
+- doorOpens
+- evidenceDing
+- evidenceShoop
+- fart
+- femaleTalk
+- galleryCheer
+- gavel
+- gotchaArin
+- holdItArin
+- lightbulb
+- longWoosh
+- maleTalk
+- morphTimeUp
+- mutter
+- noSale
+- objectionArion
+- objectionClean
+- objectionDan
+- objectionTutorialBoy
+- pageTurn
+- potatoes
+- potatoes2
+- realization
+- recordingScratch
+- scroll
+- selectBlip
+- selectBlip2
+- selectJingle
+- sfx-pichoop
+- sfx-saveblip
+- shock2
+- shoomp
+- slurp
+- smack
+- stab
+- stab2
+- supershock
+- takeTharArin
+- testimonny
+- thud
+- thud2
+- thud3
+- thud4
+- thump
+- thump2
+- thump3
+- triplegavel
+- tutorialBoyWrong
+- typewriter
+- wham
+- whoops
 
 # Songs
 
