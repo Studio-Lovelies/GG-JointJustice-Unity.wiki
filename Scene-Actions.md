@@ -17,11 +17,11 @@ Fades the screen in from black, only works if faded out.
 
 ### CAMERA_PAN
 
-Waits for completion
+Continues right after starting.
 
 Values: Number of seconds for the fade in to take, and an x and y position to pan to. 0,0 is the default position.
 
-Pans the camera over a given amount of time to a given position in a straight line, continues the story when done.
+Pans the camera over a given amount of time to a given position in a straight line. Continues story after starting. Use WAIT to add waiting for completion. 
 
 ### CAMERA_SET
 
