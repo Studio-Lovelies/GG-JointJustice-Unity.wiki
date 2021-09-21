@@ -52,6 +52,10 @@ Full list of all supported Director Action commands with links to their respecti
 
 [CONTINUE_DIALOG](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Dialogue-Actions#continue_dialog)
 
+[APPEAR_INSTANTLY](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Dialogue-Actions#appear_instantly)
+
+[HIDE_TEXTBOX](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Dialogue-Actions#hide_textbox)
+
 [WAIT](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Other-Actions#wait)
 
 [WAIT_FOR_INPUT](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Other-Actions#wait_for_input)
