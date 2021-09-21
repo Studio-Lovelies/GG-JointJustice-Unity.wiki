@@ -45,3 +45,15 @@ Instant
 Values: None
 
 Makes the next dialog add to the current one instead of replacing it.
+
+### APPEAR_INSTANTLY
+
+Values: None
+
+Makes the next line of dialogue appear all at once, instead of character by character.
+
+### HIDE_TEXTBOX
+
+Values: None
+
+Hides the dialogue textbox until the next line of dialogue.
