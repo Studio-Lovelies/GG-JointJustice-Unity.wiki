@@ -26,6 +26,8 @@ Full list of all supported Director Action commands with links to their respecti
 
 [PLAY_EMOTION](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Actor-Actions#play_emotion)
 
+[SET_ACTOR_POSITION](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Actor-Actions#set_actor_position)
+
 [FADE_OUT](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scene-Actions#fade_out)
 
 [FADE_IN](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scene-Actions#fade_in)
@@ -39,6 +41,10 @@ Full list of all supported Director Action commands with links to their respecti
 [SCENE](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scene-Actions#scene)
 
 [SHOW_ITEM](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scene-Actions#show_item)
+
+[JUMP_TO_POSITION](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scene-Actions#jump_to_position)
+
+[PAN_TO_POSITION](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scene-Actions#pan_to_position)
 
 [DIALOG_SPEED](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Dialogue-Actions#dialog_speed)
 
