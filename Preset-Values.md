@@ -233,10 +233,11 @@ Description:
 # Background Scenes
 
 - TMPH_Assistant
-- TMPH_Defense
 - TMPH_Judge
-- TMPH_Prosecution
-- TMPH_Witness
+- TMPH_Court, Has sub positions:
+  - 1: Defense
+  - 2: Witness
+  - 3: Prosecution
 
 
 # Animations
