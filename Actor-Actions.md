@@ -52,3 +52,11 @@ Waits for completion
 Values: Poses defined per [actor](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Preset-Values#actors)
 
 Makes the currently shown actor perform target emotion (fancy word animation on an actor). Practically does the same as SET_POSE, but waits for the emotion to complete. Doesn't work on all poses, possible ones are flagged. 
+
+### SET_ACTOR_POSITION
+
+Instant
+
+Values: Whole number representing the target sub-position of the currently active scene and an [actor](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Preset-Values#actors)
+
+Sets the target sub-position of the current bg-scene to have the target actor.
