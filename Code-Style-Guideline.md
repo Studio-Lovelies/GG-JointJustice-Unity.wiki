@@ -28,7 +28,7 @@ To keep the code neat and to the point, we want to make sure everyone uses the s
   * A small description of each parameter
   * A small description of the return value
 
-## Example
+### Example
 ```cs
 [SerializeField] private int m_veryCoolThing = 3;
 
