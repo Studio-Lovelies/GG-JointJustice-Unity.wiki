@@ -70,3 +70,13 @@ Continues instantly, but takes time.
 Values: Whole number representing the target sub-position of the currently active scene followed by a decimal number representing the amount of time the pan should take in seconds.
 
 Makes the camera pan to focus on the target sub-position of the currently active scene. Takes the provided amount of time to complete. If you want the system to wait for completion, call WAIT with the appropriate amount of seconds afterwards.
+
+### PLAY_ANIMATION
+
+Plays a fullscreen animation. Takes the name of one of the following fullscreen animation.
+* GavelHit
+* RossGalaxyBrain
+* WitnessTestimony
+* CrossExamination
+* GoodBoy
+* BadBoy
