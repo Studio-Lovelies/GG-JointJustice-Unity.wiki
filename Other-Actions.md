@@ -30,6 +30,14 @@ Values: [Song](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Pre
 
 Plays the provided song. Stops the current one. Loops infinitely.
 
+### STOP_SONG
+
+Instant
+
+Values: None
+
+If music is currently playing, stop it!
+
 ### ADD_EVIDENCE
 
 Instant
