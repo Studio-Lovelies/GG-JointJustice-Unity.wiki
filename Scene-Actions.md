@@ -33,11 +33,12 @@ Sets the camera to a given position.
 
 ### SHAKESCREEN
 
-Waits for completion
-
-Value: Decimal number representing the intensity of the screen shake.
-
 Shakes the screen.
+
+Values:
+* Decimal number representing the intensity of the screen shake
+* Decimal number representing the duration of the shake
+* (Optional) true or false for whether the narrative script should continue immediately (false) or wait for the shake to finish (true)
 
 ### SCENE
 
