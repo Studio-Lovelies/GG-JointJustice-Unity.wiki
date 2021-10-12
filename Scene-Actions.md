@@ -38,7 +38,7 @@ Shakes the screen.
 Values:
 * Decimal number representing the intensity of the screen shake
 * Decimal number representing the duration of the shake
-* (Optional) true or false for whether the narrative script should continue immediately (false) or wait for the shake to finish (true)
+* (Optional, false by default) true or false for whether the narrative script should continue immediately (false) or wait for the shake to finish (true)
 
 ### SCENE
 
