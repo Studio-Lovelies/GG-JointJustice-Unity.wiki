@@ -14,7 +14,7 @@ Values: None
 
 Waits for user input before continuing.
 
-### PLAYSFX
+### PLAY_SFX
 
 Instant
 
@@ -22,7 +22,7 @@ Values: [SFX](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Pres
 
 Plays provided SFX
 
-### PLAYSONG
+### PLAY_SONG
 
 Instant
 
