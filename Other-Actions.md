@@ -70,10 +70,10 @@ Values: None
 
 Forces the evidence menu open and doesn't continue the story until the player presents evidence.
 
-### SUBSITUTE_EVIDENCE
+### SUBSTITUTE_EVIDENCE
 
 Instant
 
 Values: [Evidence](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Preset-Values#evidence)
 
-Subsitutes the provided evidence for their subsitute.
+Substitutes the provided evidence for their substitute.
