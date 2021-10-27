@@ -31,7 +31,7 @@ Values: x and y position to set to. 0,0 is the default position.
 
 Sets the camera to a given position.
 
-### SHAKESCREEN
+### SHAKE_SCREEN
 
 Shakes the screen.
 
