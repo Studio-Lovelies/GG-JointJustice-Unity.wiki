@@ -22,7 +22,7 @@ Values: None
 
 Resets the dialogue and punctuation speeds back to default.
 
-### AUTOSKIP
+### AUTO_SKIP
 
 Instant
 
