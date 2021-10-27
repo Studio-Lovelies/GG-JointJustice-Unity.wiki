@@ -16,7 +16,7 @@ Full list of all supported Director Action commands with links to their respecti
 
 [ACTOR](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Actor-Actions#actor)
 
-[SHOWACTOR](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Actor-Actions#showactor)
+[SHOW_ACTOR](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Actor-Actions#showactor)
 
 [SPEAK](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Actor-Actions#speak)
 
@@ -36,7 +36,7 @@ Full list of all supported Director Action commands with links to their respecti
 
 [CAMERA_SET](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scene-Actions#camera_set)
 
-[SHAKESCREEN](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scene-Actions#shakescreen)
+[SHAKE_SCREEN](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scene-Actions#shakescreen)
 
 [SCENE](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scene-Actions#scene)
 
@@ -52,7 +52,7 @@ Full list of all supported Director Action commands with links to their respecti
 
 [CLEAR_SPEED](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Dialogue-Actions#clear_speed)
 
-[AUTOSKIP](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Dialogue-Actions#autoskip)
+[AUTO_SKIP](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Dialogue-Actions#autoskip)
 
 [DISABLE_SKIPPING](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Dialogue-Actions#disable_skipping)
 
@@ -66,9 +66,9 @@ Full list of all supported Director Action commands with links to their respecti
 
 [WAIT_FOR_INPUT](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Other-Actions#wait_for_input)
 
-[PLAYSFX](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Other-Actions#playsfx)
+[PLAY_SFX](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Other-Actions#playsfx)
 
-[PLAYSONG](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Other-Actions#playsong)
+[PLAY_SONG](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Other-Actions#playsong)
 
 [ADD_EVIDENCE](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Other-Actions#add_evidence)
 
@@ -78,4 +78,4 @@ Full list of all supported Director Action commands with links to their respecti
 
 [PRESENT_EVIDENCE](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Other-Actions#present_evidence)
 
-[SUBSITUTE_EVIDENCE](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Other-Actions#subsitute_evidence)
+[SUBSTITUTE_EVIDENCE](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Other-Actions#substitute_evidence)
