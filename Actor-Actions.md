@@ -9,7 +9,7 @@ Values: [Actors](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/P
 Sets the current shown actor on screen to the one provided. Starts it in the normal pose.
 
 
-### SHOWACTOR
+### SHOW_ACTOR
 
 Instant
 
