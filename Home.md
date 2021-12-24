@@ -42,6 +42,8 @@ Full list of all supported Director Action commands with links to their respecti
 
 [SHOW_ITEM](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scene-Actions#show_item)
 
+[HIDE_ITEM](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scene-Actions#hide_item)
+
 [JUMP_TO_POSITION](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scene-Actions#jump_to_position)
 
 [PAN_TO_POSITION](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scene-Actions#pan_to_position)
