@@ -32,6 +32,16 @@ Example: &SPEAK:Arin
 
 Makes the next non-action line spoken by the provided actor. If the speaking actor matches the actor on screen, it makes their mouth move when speaking.
 
+### NARRATE
+
+Instant
+
+Values (none)
+
+Example: &NARRATE
+
+Makes the next non-action line spoken by the narrator, no name will be displayed.
+
 
 ### THINK
 
