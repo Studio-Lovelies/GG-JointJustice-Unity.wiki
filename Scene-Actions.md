@@ -111,3 +111,23 @@ Plays a fullscreen animation. Takes the name of one of the following fullscreen 
 * BadBoy
 
 Example: &PLAY_ANIMATION:GavelHit
+
+### BEGIN_WITNESS_TESTIMONY
+
+Instant
+
+Values: None
+
+Example: &BEGIN_WITNESS_TESTIMONY
+
+Enables the flashing witness testimony sign in the upper left corner of the screen.
+
+### END_WITNESS_TESTIMONY
+
+Instant
+
+Values: None
+
+Example: &BEGIN_WITNESS_TESTIMONY
+
+Disables the flashing witness testimony sign in the upper left corner of the screen.
