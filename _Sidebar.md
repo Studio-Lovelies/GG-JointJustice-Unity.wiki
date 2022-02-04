@@ -4,6 +4,7 @@
 - [Director Actions](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/tree/develop/docs/methods)
 ---
 ### Technical Design Documentation
+- [Code Style Guideline](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Code-Style-Guideline)
 - [Assemblies](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Assemblies)
 - [Building the Game](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Building-the-Game)
 - [Automated Documentation Generation](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Automated-Documentation-Generation)
