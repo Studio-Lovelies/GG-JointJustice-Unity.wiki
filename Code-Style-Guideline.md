@@ -20,7 +20,13 @@ To keep the code neat and to the point, we want to make sure everyone uses the s
 ## Methods
 * All methods must be written in [PascalCase](#pascalcase)
 * Function names should correspond to the functionality of the function. Please call this out during PRs if it is not the case
-* Brackets for methods start on the next line
+* Curly braces for method bodies start on **the next line**, on the **same indentation level** as the method declarations:
+  ```cs
+  private bool DoTheThing(int newThing)
+  {
+    return true;
+  }
+  ```
 * Provide a summary for each method you write, which includes:
   * A small description of your method
   * A small description of each parameter
