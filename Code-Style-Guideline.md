@@ -7,13 +7,11 @@ For example: `DoTheThing()`
 Writing variable or method names, starting with an lowercase letter, and starting every subsequent word with an uppercase letter, without any `-`.  
 For example: `doTheThing()`
 
-
 # Variables and methods
 To keep the code neat and to the point, we want to make sure everyone uses the same styling for their code.
 
 ## Variables
 * All variables must be written in [camelCase](#camelcase)
-* Use `var` with discretion. If `var` is found to be confusing during a pr, comment on it to have it changed
 * Start all member variables with `_` to distinguish them from local variables
 * Keep member variables private, and use properties to access them in code. If the variable needs to be changed in the editor, use `[SerializeField]` in front of it
 * All properties should be in [PascalCase](#pascalcase)
