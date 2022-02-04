@@ -103,7 +103,7 @@ To make sure designers can use our scripts to create scenes properly, and to mak
 ## Editor flags
 * When creating a variable that needs to be exposed to the Unity editor, use `[SerializeField]` in front of it on the same line
 * Use a `[Header(“HeaderName”)]` to group variables together in the editor if necessary
-* Use the `[Tooltip(“This is shown on hover”)]` tags to give designers more info for the variables
+* Use `[Tooltip(“Content)]` only when not being redundant and adding non-inferable information (if you feel usage is superfluous)
 * Use the `[Range(0, 2000)]` tag to limit the range of number variables in the editor. This has the side effect of adding a slider bar to it, so use it sparingly / where needed
 * Use `[ReadOnly]` tag to make the value not editable in the editor. Good for debugging
 
