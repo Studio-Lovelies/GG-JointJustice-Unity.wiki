@@ -38,3 +38,16 @@ The documentation generator works by utilizing the ability of C# to parse other 
 6. Methods are grouped based on the value of the `<category>` xml documentation tag
 7. For each created group a `.md`-file is created using the value as file name and generated documentation for all methods of that category as file content
 8. The [constants document](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/blob/develop/docs/constants.md) is generated containing all files matching the [`validFiles`](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/blob/develop/unity-ggjj/Assets/Scripts/TextDecoder/ActionDecoder.cs#:~:text=///%20%3Cparam%20name%3D%22evidence%22-,validFiles%3D%22Assets/ScriptableObjects/Evidence/*.asset%22,-%3EName%20of%20evidence%20to%20add)-attribute value for every parameter type
+
+---
+
+# Why not directly update the Wiki?
+As outlined above, the documents generated on pull request creation or update, are stored inside a subdirectory of our main repository.
+
+While the underlying `Wiki`-tab of GitHub repositories is actually just another Git repository (https://github.com/Studio-Lovelies/GG-JointJustice-Unity.wiki.git), the `Wiki`-tab does not support branches.
+
+Having the docs instead be pushed to the `.wiki` repository would introduce two limitations:
+- potential changes to documentation as a result of changes to the `ActionDecoder` inside a branch, would not be visible inside the Pull Request
+- **EITHER**...
+  - the changes would not become visible until the branch is merged **OR...**
+  - the changes would already be applied before a pull request is merged, resulting in out-of-date documentation
