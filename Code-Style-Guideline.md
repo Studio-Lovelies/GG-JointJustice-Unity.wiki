@@ -1,3 +1,15 @@
+# Knowledge Requirements
+This document is best read with a basic understanding of...
+ - **object-oriented programming**
+ - **C#**
+ - **Unity**-specific concepts like [`UnityEngine` and `UnityEditor` attributes](https://docs.unity3d.com/Manual/Attributes.html)
+
+# Overview
+This document outlines our approach to code style for this repository.  
+It is **highly encouraged** to address violations if you stumble across them, while working on the codebase, even if your **PR is unrelated** or **code was originally written by another team-member**.
+
+If you have suggestions or concerns regarding these rules, feel free to open up a new or participate in [already existing discussions](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/discussions).
+
 # Terminology
 ## PascalCase
 Writing variable or method names, starting with an uppercase letter, and starting every subsequent word with an uppercase letter, without any `-`.  
