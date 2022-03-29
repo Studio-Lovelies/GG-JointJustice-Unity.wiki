@@ -5,7 +5,10 @@
 ---
 ### Technical Design Documentation
 - [Code Style Guideline](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Code-Style-Guideline)
+- [Word List](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Word-List)  
+<br />
+
 - [Assemblies](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Assemblies)
 - [Building the Game](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Building-the-Game)
 - [Automated Documentation Generation](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Automated-Documentation-Generation)
-- [Word List](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Word-List)
+- [Changing Pull Request checks](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Changing-the-checks-required-to-merge-a-Pull-Request)
