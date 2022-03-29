@@ -3,7 +3,7 @@ This document is not dependent on other topics.
 
 # Overview
 This document outlines, how to **add new** or **remove existing** checks before a PR can be merged.  
-⚠️ Make sure to update this document, when making changes to the required checks. ⚠️ 
+⚠️ Make sure to update this document when making changes to the required checks. ⚠️ 
 
 Right now, the following checks need to pass successfully in order for a PR to be mergeable:
 - **2 other people need to manually approve the PR**  
@@ -14,11 +14,11 @@ Right now, the following checks need to pass successfully in order for a PR to b
     - Windows x86
     - Linux
     - macOS
-    - ~~WebGL~~
-  - ~~**all automated tests**~~
-    - ~~EditMode~~
-    - ~~PlayMode Scripts~~
-    - ~~PlayMode Scenes~~
+    - WebGL
+  - **all automated tests**
+    - EditMode
+    - PlayMode Scripts
+    - PlayMode Scenes
 
 # Changing the required checks
  
