@@ -11,3 +11,4 @@ Wiki pages explaining how to create scripts using inky for this GG-Joint Justice
 - [Assemblies](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Assemblies)
 - [Building the Game](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Building-the-Game)
 - [Automated Documentation Generation](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Automated-Documentation-Generation)
+- [Changing Pull Request checks](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Changing-the-checks-required-to-merge-a-Pull-Request)
