@@ -28,7 +28,7 @@ Examples include:
 [**A full list of Actions can be found here.**](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/tree/develop/docs/methods)  
 This list is [auto-generated](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Automated-Documentation-Generation) whenever new Actions are added, removed or modified.
 
-Using an Action is done by starting the line with '&'. Then, in full caps, the name of the action. Most actions support parameters, or values, as well. They are using by following the action with ':', and then any parameters, separated by ','. For example:
+Using an Action is done by starting the line with `&`. Then, in full caps, the name of the action. Most actions support parameters, or values, as well. They are using by following the action with `:`, and then any parameters, separated by `,`. For example:
 
 You can introduce branching paths using choices. When doing so, make sure that a choice is marked as "+ [Choice Text]". If you don't do this, inky will interpret it as a spoken line after choosing it.
 
