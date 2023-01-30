@@ -8,7 +8,7 @@ This document depends on basic knowledge of
 
 # General
 By design, you can build the game in various ways.  
-This document outlines all possible ways to generate an executable for Windows, macOS, Linux, and supported automated build systems.
+This document outlines all options to generate an executable for Windows, macOS, Linux, using manual and automated build systems.
 
 # Automatically using GitHub Actions
 [GitHub Actions](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/actions) build the game for various platforms [automatically on certain conditions](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/blob/develop/.github/workflows/build.yml#L2-L18).  
