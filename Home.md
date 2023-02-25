@@ -8,6 +8,7 @@ Wiki pages explaining how to create scripts using inky for this GG-Joint Justice
 
 # Technical Design Documentation
 - [Code Style Guideline](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Code-Style-Guideline)
+- [Maintained Branches](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Maintained-Branches)
 - [Word List](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Word-List)  
 <br />
 
