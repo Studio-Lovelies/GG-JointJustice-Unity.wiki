@@ -2,8 +2,14 @@
 This document is not dependent on other topics.
 
 # Overview
-To keep friction for writers low, the entire game's story can be programmed without the use of Unity or C#.  
-For this, we utilize [`.ink`](#ink)-files which contain dialogue, dialogue options and [**Actions**](#actions) that can be used to control things like audio, animations, camera movement, evidence and other gameplay elements.
+To keep friction for writers low, the entire game's story can be programmed without the use of Unity or C#:
+1. Run the game
+2. Start a new game
+3. Once you see the first line of dialogue, press `Ctrl+R`
+4. A text editor will open (if not, select `Notepad` when asked for an app to open `.ink` files)
+5. Edit and save the file
+6. The game will restart the script automatically
+![Game_Grumps_-_Joint_Justice_DXJegeNwe1](https://user-images.githubusercontent.com/1689033/226142481-5dd7254a-43ab-4f0d-8823-f56619dfe055.gif)
 
 # How to use inky
 Using inky itself is quite easy, and is fully documented.
