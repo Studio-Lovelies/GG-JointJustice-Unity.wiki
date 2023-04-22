@@ -7,7 +7,6 @@
 | `bugfix/<issueid>-<human-readable-suffix>`   | [active<sup>?</sup>](#active-branches)     | Created from develop and merged back into develop. <br /> Used to fix bugs. <br /> `issueid` must match [the related GitHub Issue](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/issues).             |
 | `master`                                     | unused                                     | _to be deleted on Feburary 25th_                                                                                                                                                                                                                     |
 | `release/case<last-case-number>`             | [archival<sup>?</sup>](#archival-branches) | [Matches itch.io releases.](https://studiolovelies.itch.io/ggjj-lua) Considered read-only.                                                                                                                           |
-| `baby`                                       | [archival<sup>?</sup>](#archival-branches) | Oh no, the secret DLC!                                                                                                                                                                                               |
 
 Other branch prefixes may be used, if the change doesn't related to a GitHub Issue.
 
