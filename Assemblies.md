@@ -1,4 +1,4 @@
-# Knowledge Requirements
+# Knowledge requirements
 This document is best read with a basic understanding of...
  - **C#** and [Assemblies](https://docs.microsoft.com/en-us/dotnet/standard/assembly/)
  - **Unity**-specific concepts like [Assembly definitions](https://docs.unity3d.com/Manual/ScriptCompilationAssemblyDefinitionFiles.html) and [Edit Mode vs. Play Mode tests](https://docs.unity3d.com/Packages/com.unity.test-framework@1.0/manual/edit-mode-vs-play-mode-tests.html)
