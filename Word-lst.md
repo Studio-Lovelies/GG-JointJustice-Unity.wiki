@@ -1,4 +1,4 @@
-# Knowledge Requirements
+# Knowledge requirements
 This document is best read with a basic understanding of...
  - **object-oriented programming**
  - **C#**
