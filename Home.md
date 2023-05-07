@@ -1,7 +1,7 @@
 Welcome to the GG-JointJustice-Unity wiki!
 
 # Scripting language
-Wiki pages explaining how to create scripts using inky for Game Grumps: Joint Justice
+Wiki pages explaining how to create scripts using Inky for Game Grumps: Joint Justice
 
 - [Writing scripts](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scripting-Basics-using-Inky)
 - [Director actions](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/tree/develop/docs/methods)
