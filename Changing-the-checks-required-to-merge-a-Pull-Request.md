@@ -1,4 +1,4 @@
-# Knowledge Requirements
+# Knowledge requirements
 This document is not dependent on other topics.
 
 # Overview
