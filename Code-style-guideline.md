@@ -1,4 +1,4 @@
-# Knowledge Requirements
+# Knowledge requirements
 This document is best read with a basic understanding of...
  - **object-oriented programming**
  - **C#**
@@ -123,5 +123,5 @@ For example: `doTheThing()`
   * [Use: `yield return null` rather than `yield return new WaitForEndOfFrame()`](http://answers.unity.com/answers/755208/view.html)
   * Use `yield return TestTools.WaitForState(...)` rather than `yield return new WaitForSeconds(...)`
 
-# General Guidelines
+# General guidelines
 - Use scriptable objects to create data structures which can be created by designers in editor
