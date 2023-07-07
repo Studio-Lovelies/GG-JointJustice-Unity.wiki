@@ -6,6 +6,8 @@
 | Bits per sample | 32 |
 | Sample rate | 44100 |
 
+Generally, avoid lossy containers (`.mp3`) and codecs (`Theora`).
+
 # Sprites
 ## Bachgrounds
 | Property | Value |
@@ -15,7 +17,7 @@
 | Height | 180px |
 
 Sprites should always be 320x180, even if the actual object is smaller.   
-| Example | Example |
+| Full image (320x180) | Partial image (still 320x180) |
 | -- | -- |
 | ![CourtDefense1](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/69b232e5-b29d-41ad-b926-81e306af5e55) | ![CourtDefense2](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/b2af619d-8168-4037-a7e8-4afd591f51ca) |
 
