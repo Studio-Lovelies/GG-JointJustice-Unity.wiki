@@ -3,7 +3,7 @@
 | --- | --- |
 | File container | `.wav` / lossless `.ogg` |
 | Channels | 2 (Stereo) |
-| Bits per sample | 32 |
+| Bits per sample | 24 |
 | Sample rate | 44100 |
 
 Generally, avoid lossy containers (`.mp3`) and codecs (`Theora`).
