@@ -30,10 +30,11 @@ This allows easy layering:
 | --- | --- |
 | Width | 320px x _Frame Count_ |
 | Height | 180px |
-| File ending | .png |
+| File ending | `.png` |
 | Interlacing | Non-interlaced |
 | Color space | RGB with Alpha |
 
-Animated sprites should be 180px in height and 320px in width **per frame**. If you need 5 frames, 320px x 5 frames = 1600px.
+Animated sprites should be 180px in height and 320px in width **per frame**.  
+**Example:** If you need 5 frames, 320px x 5 frames = 1600px.
 
 ![Nodding_ani](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/bcc550a5-8f63-4a39-b713-820e0db68247)
