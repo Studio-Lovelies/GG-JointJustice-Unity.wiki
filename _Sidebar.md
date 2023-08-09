@@ -1,4 +1,8 @@
-### [Home](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki)
+### Preparing assets for the game
+- [Source asset formats](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Source-asset-formats)
+---
+### [Writing scripts](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scripting-Basics-using-Inky)
+- [Director actions](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/tree/develop/docs/methods)
 ---
 ### [Writing scripts](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scripting-Basics-using-Inky)
 - [Director actions](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/tree/develop/docs/methods)
