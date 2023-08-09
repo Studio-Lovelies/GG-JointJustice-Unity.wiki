@@ -22,7 +22,7 @@ Sprites should always be 320x180, even if the actual object is smaller.
 | ![CourtDefense1](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/69b232e5-b29d-41ad-b926-81e306af5e55) | ![CourtDefense2](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/b2af619d-8168-4037-a7e8-4afd591f51ca) |
 
 This allows easy layering:  
-![image](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/80f63a7d-fb22-40b3-a4c2-937bf5d11d32)
+![image](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/77cc1133-949c-483e-b462-9e5a155ce1e7)
 
 ## Animated Sprites
 
@@ -36,5 +36,8 @@ This allows easy layering:
 
 Animated sprites should be 180px in height and 320px in width **per frame**.  
 **Example:** If you need 5 frames, 320px x 5 frames = 1600px.
-
-![Nodding_ani](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/bcc550a5-8f63-4a39-b713-820e0db68247)
+![Nodding_ani](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/bcc550a5-8f63-4a39-b713-820e0db68247)  
+![animated](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/2c8becd4-807f-4f2d-bdbf-04f3ea5c95d6)  
+To change timings, either change the timings in the Unity editor or repeat the frames inside the source .png file:  
+![image](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/141e5155-3bd7-4358-ae1e-621dede5d60c)  
+![animated delayed](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/b9ac9b4c-7c35-4b4c-928b-db210eeb2142)
