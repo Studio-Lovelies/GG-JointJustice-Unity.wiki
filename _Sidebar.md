@@ -4,9 +4,6 @@
 ### [Writing scripts](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scripting-Basics-using-Inky)
 - [Director actions](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/tree/develop/docs/methods)
 ---
-### [Writing scripts](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Scripting-Basics-using-Inky)
-- [Director actions](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/tree/develop/docs/methods)
----
 ### Technical Design Documentation
 - [Code style guideline](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Code-Style-Guideline)
 - [Maintained branches](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Maintained-Branches)  
