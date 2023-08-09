@@ -22,7 +22,7 @@ Sprites should always be 320x180, even if the actual object is smaller.
 | ![CourtDefense1](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/69b232e5-b29d-41ad-b926-81e306af5e55) | ![CourtDefense2](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/b2af619d-8168-4037-a7e8-4afd591f51ca) |
 
 This allows easy layering:  
-![image](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/77cc1133-949c-483e-b462-9e5a155ce1e7)
+![image](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/3fd822a6-91d6-4c0d-b3d2-d4254ee00f40)
 
 ## Animated Sprites
 
