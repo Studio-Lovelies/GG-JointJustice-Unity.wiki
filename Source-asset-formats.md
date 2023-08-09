@@ -1,4 +1,11 @@
+# Overview
+Various departments work with various file types and tools. This page offers guidelines on how to provide assets to the programmers for integration into Unity.
+
+- Save your **original data** in a format that is lossless and easy to work with **for you and your department**
+- In addition to your original data, offer a **separate export** to **the programming team** in the following formats, to enable easy integration of your assets into Unity
+
 # Audio
+This applies to both sound effects and music.
 | Property | Value |
 | --- | --- |
 | File container | `.wav` / lossless `.ogg` |
