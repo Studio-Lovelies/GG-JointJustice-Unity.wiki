@@ -1,5 +1,8 @@
 Welcome to the GG-JointJustice-Unity wiki!
 
+# Preparing assets for the game
+- [Source asset formats](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/wiki/Source-asset-formats)
+
 # Scripting language
 Wiki pages explaining how to create scripts using Inky for Game Grumps: Joint Justice
 
