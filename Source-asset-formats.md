@@ -23,7 +23,7 @@ If you want your music to loop seamlessly, make sure it follows the following st
 3. one complete loop again
 4. outro _(optional)_
 
-When sending over the file, measure the exact timings of `3.` and `4.`. The game will use these as loop markers.  
+Measure the exact timings of `3.` and `4.`. The game will use these as loop markers.  
 Measure these points in either one of two formats:
 - `hh:mm:ss.MMM`, e.g.:
   - `3.`: `00:01:37.123`
@@ -36,13 +36,13 @@ Measure these points in either one of two formats:
 To get your song ready for integration in Unity, follow the following steps:
 
 1. Export your song [using the properties outlined at the top](#Audio)
-1. Open your song in [mp3tag](https://www.mp3tag.de/en/index.html)
-2. Select `View` → `Extended Tags` and set two tags:
+2. Open your song in [mp3tag](https://www.mp3tag.de/en/index.html)
+3. Select `View` → `Extended Tags` and set two tags:
    - `LOOP_START` with the value of `3.`
    - `LOOP_END` with the value of `4.`
-3. Save the file
-4. Upload the file to [this Google Drive](https://discord.com/channels/274342839041916928/622212515832659990/1129113708468129903)
-5. Ping a programmer and let them know the song is ready for integration
+4. Save the file
+5. Upload the file to [this Google Drive](https://discord.com/channels/274342839041916928/622212515832659990/1129113708468129903)
+6. Ping a programmer and let them know the song is ready for integration
 
 
 # Sprites
