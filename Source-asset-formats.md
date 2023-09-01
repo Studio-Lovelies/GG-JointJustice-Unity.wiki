@@ -17,7 +17,7 @@ Generally, avoid lossy containers (`.mp3`) and codecs (`Theora`).
 
 ## Music
 ### Seamless loops
-If you want your music to loop seamlessly, make sure it follows the following structure:
+To make sure reverb and other decaying effects properly loop, use the following song structure:
 1. intro _(optional)_
 2. one complete loop
 3. one complete loop again
