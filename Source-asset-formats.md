@@ -23,8 +23,11 @@ To make sure reverb and other decaying effects properly loop, use the following 
 3. one complete loop again
 4. outro _(optional)_
 
-Measure the exact timings of `3.` and `4.`. The game will use these as loop markers.  
-Measure these points in either one of two formats:
+Measure the exact timings of the start of `3.` and the start of `4.`. If you don't have an outro, use the end of `3.` instead.  
+
+The game will use these as loop markers.
+
+Measure these points in one of two formats:
 - `hh:mm:ss.MMM`, e.g.:
   - `3.`: `00:01:37.123`
   - `4.`: `00:02:18.342`
@@ -33,7 +36,7 @@ Measure these points in either one of two formats:
   - `4.`: `139762386`
 
 ### From DAW to Unity
-To get your song ready for integration in Unity, follow the following steps:
+Complete these steps, to get your song ready for integration in Unity:
 
 1. Export your song [using the properties outlined at the top](#Audio)
 2. Open your song in [mp3tag](https://www.mp3tag.de/en/index.html)
