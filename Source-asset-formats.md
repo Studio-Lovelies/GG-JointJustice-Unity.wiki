@@ -41,7 +41,7 @@ To get your song ready for integration in Unity, follow the following steps:
    - `LOOP_START` with the value of `3.`
    - `LOOP_END` with the value of `4.`
 3. Save the file
-4. Upload the file to [the team Google Drive](https://discord.com/channels/274342839041916928/622212515832659990/1129113708468129903)
+4. Upload the file to [this Google Drive](https://discord.com/channels/274342839041916928/622212515832659990/1129113708468129903)
 5. Ping a programmer and let them know the song is ready for integration
 
 
