@@ -18,7 +18,7 @@ For this to work, [this GitHub Action](https://github.com/Studio-Lovelies/GG-Joi
 
 # Making Changes to the Generator and Running it Locally
 To make changes to the source code of the documentation generator...
-1. Install the latest [.NET 6 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
+1. Install the latest [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 2. Make changes to the source code inside [`/docs_generator`](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/tree/develop/docs_generator)
 3. Compile the app
 4. Run the generated executable with `/unity-ggjj` set as current working directory
