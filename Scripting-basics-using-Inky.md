@@ -3,12 +3,13 @@ This document is not dependent on other topics.
 
 # Overview
 To keep friction for writers and artists low, the entire game's story and two sprites can be changed without the use of Unity or C#:
-1. Run the game
-2. Start a new game
-3. Once you see the first line of dialogue, press `Ctrl+R`
-4. A file browser will open
-5. Edit and save the files
-6. The game will restart the script automatically
+1. [Download the game](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/releases/tag/v0.0.5-runtimeedit.5) 
+2. Run the game
+3. Start a new game
+4. Once you see the first line of dialogue, press `Ctrl+R`
+5. A file browser will open
+6. Edit and save the files
+7. The game will restart the script automatically
 ![Game_Grumps_-_Joint_Justice_DXJegeNwe1](https://user-images.githubusercontent.com/1689033/226142481-5dd7254a-43ab-4f0d-8823-f56619dfe055.gif)
 
 # How to use inky
