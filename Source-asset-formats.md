@@ -49,7 +49,7 @@ Complete these steps, to get your song ready for integration in Unity:
 
 
 # Sprites
-## Bachgrounds
+## Backgrounds
 | Property | Value |
 | --- | --- |
 | File ending | `.png` |
