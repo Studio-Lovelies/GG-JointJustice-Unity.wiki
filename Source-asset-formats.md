@@ -76,8 +76,8 @@ This allows easy layering:
 
 Animated sprites should be 180px in height and 320px in width **per frame**.  
 **Example:** If you need 5 frames, 320px x 5 frames = 1600px.
-![Nodding_ani](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/bcc550a5-8f63-4a39-b713-820e0db68247)  
+![251863816-bcc550a5-8f63-4a39-b713-820e0db68247](https://github.com/user-attachments/assets/d3af44d1-7091-439b-b59f-54dfc1187b0b)
 ![animated](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/2c8becd4-807f-4f2d-bdbf-04f3ea5c95d6)  
-To change timings, either change the timings in the Unity editor or repeat the frames inside the source .png file:  
-![image](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/141e5155-3bd7-4358-ae1e-621dede5d60c)  
+To change timings repeat frames inside the source .png file:  
+![259565307-141e5155-3bd7-4358-ae1e-621dede5d60c](https://github.com/user-attachments/assets/e0469533-b997-4eed-81b1-c52834520cda)
 ![animated delayed](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/assets/1689033/b9ac9b4c-7c35-4b4c-928b-db210eeb2142)
