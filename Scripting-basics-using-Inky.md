@@ -3,7 +3,7 @@ This document is not dependent on other topics.
 
 # Overview
 To keep friction for writers and artists low, the entire game's story and two sprites can be changed without the use of Unity or C#:
-1. [Download the game](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/releases/tag/v0.0.5-runtimeedit.5) 
+1. [Download the game](https://github.com/Studio-Lovelies/GG-JointJustice-Unity/releases/) 
 2. Run the game
 3. Start a new game
 4. Once you see the first line of dialogue, press `Ctrl+R`
